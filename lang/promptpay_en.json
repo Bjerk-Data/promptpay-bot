@@ -5,61 +5,11 @@
   "button_sell": "🛠️ Sell a Prompt",
   "button_account": "👤 My Account",
   "button_affiliate": "📣 Affiliate Link",
-
   "browse_choose_category": "Choose a category:",
   "category_chatgpt": "🔹 ChatGPT",
   "category_midjourney": "🔹 Midjourney",
   "category_seo": "🔹 SEO & Marketing",
   "category_canva": "🔹 Canva Templates",
   "category_trending": "🔹 Trending 🔥",
-  "category_all": "🔹 All Prompts (random mix)",
-
-  "prompt_display_title": "💡 Prompt:",
-  "prompt_display_price": "💸 Price:",
-  "prompt_display_rating": "⭐ Rating:",
-  "prompt_button_view": "🔍 View Full Prompt",
-  "prompt_button_buy": "🛒 Buy Now",
-
-  "payment_confirm": "Pay {price} to unlock this prompt.",
-  "payment_button_confirm": "✅ Pay with Card",
-  "payment_button_cancel": "❌ Cancel",
-
-  "after_purchase_thank_you": "✅ Thanks for your purchase! Here is your prompt:",
-  "prompt_label_full": "✍️ Prompt:",
-  "prompt_button_save": "💾 Save Prompt",
-  "prompt_button_share": "🔁 Share in Group",
-
-  "sell_intro": "🎉 Great! Let's list your prompt for sale.",
-  "sell_platform": "Which platform is this prompt for?",
-  "platform_chatgpt": "🔘 ChatGPT",
-  "platform_midjourney": "🔘 Midjourney",
-  "platform_other": "🔘 Other",
-  "sell_title": "What’s the title of your prompt?",
-  "sell_text": "Paste the full prompt below (max 2000 characters):",
-  "sell_price": "Set a price:",
-  "price_199": "🔘 $1.99",
-  "price_299": "🔘 $2.99",
-  "price_499": "🔘 $4.99",
-  "price_custom": "🔘 Custom: [Enter price]",
-  "sell_confirm": "✅ Ready to publish?",
-  "sell_publish": "📤 Publish Prompt",
-  "sell_cancel": "❌ Cancel",
-  "sell_submitted": "📨 Your prompt has been submitted and will be reviewed shortly.\nOnce approved, it will appear in the marketplace.",
-
-  "account_overview": "👤 Your Account:\n• Prompts Purchased: {purchased}\n• Prompts Sold: {sold}\n• Earnings Available: {available}\n• Pending Payout: {pending}",
-  "affiliate_link_label": "🔗 Your affiliate link:",
-  "account_buttons": {
-    "payout": "💳 Request Payout",
-    "purchases": "📦 My Purchases",
-    "stats": "📈 Stats"
-  },
-
-  "affiliate_intro": "🔗 Earn money by sharing PromptPay!",
-  "affiliate_info": "For every person who starts the bot via your link and makes a purchase, you earn 25% commission.",
-  "affiliate_link_display": "Your unique link:",
-  "affiliate_buttons": {
-    "copy": "📎 Copy Link",
-    "stats": "📈 View Stats"
-  },
-  "affiliate_stats": "👥 Referred Users: {users}\n💰 Commission Earned: {commission}\n🎯 Conversion Rate: {conversion_rate}%"
+  "category_all": "🔹 All Prompts (random mix)"
 }
